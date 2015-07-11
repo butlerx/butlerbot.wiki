@@ -31,7 +31,7 @@ All of these commands are case insensitive and are trimmed for whitespace so "!s
 
 ### Staring a new game
 
-To start a new game you can do use any of the following commands
+To start a new game you can use any of the following commands
 
 * !start
 * !join
