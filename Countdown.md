@@ -52,6 +52,12 @@ If you accpet a challenge from a player who hasn't challenged you, this command 
 
 ### Locking your answer
 
+In order to lock your answer you can use the following command either in the Countdown channel or in PM:
+
+* !lock
+
+This will lock your answer, and you will not be able to change it. If both players lock in their answer the round will end and the game will move on to the next round after scores are updated.
+
 ### Conundrum
 
 ## Configuration
