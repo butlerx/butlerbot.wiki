@@ -1,11 +1,14 @@
 * [Home](https://github.com/creadak/creabot/wiki)
   * [Cards Against Humanity](https://github.com/creadak/creabot/wiki/Cards-Against-Humanity)
-    * Playing
-    * Configuration
-    * Database setup
+    * [Commands](https://github.com/creadak/creabot/wiki/Cards-Against-Humanity#commands)
+    * [Playing](https://github.com/creadak/creabot/wiki/Cards-Against-Humanity#configuration)
+    * [Configuration](https://github.com/creadak/creabot/wiki/Cards-Against-Humanity#configuration)
+    * [Database Setup](https://github.com/creadak/creabot/wiki/Cards-Against-Humanity#database-setup)
   * [Countdown](https://github.com/creadak/creabot/wiki/Countdown)
-    * Playing
-    * Configuration
+    * [Commands](https://github.com/creadak/creabot/wiki/Countdown#commands)
+    * [Playing](https://github.com/creadak/creabot/wiki/Countdown#playing)
+    * [Configuration](https://github.com/creadak/creabot/wiki/Countdown#configuration)
   * [Dublin Bus](https://github.com/creadak/creabot/wiki/Dublin-Bus)
-    * Usage
-    * Configuration
+    * [Commands](https://github.com/creadak/creabot/wiki/Dublin-Bus#commands)
+    * [Usage](https://github.com/creadak/creabot/wiki/Dublin-Bus#Usage)
+    * [Configuration](https://github.com/creadak/creabot/wiki/Dublin-Bus#configuration)
