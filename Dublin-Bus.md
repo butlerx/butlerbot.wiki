@@ -1,5 +1,7 @@
 Placeholder
 
+## Commands
+
 ## Usage
 
 ### Stop
