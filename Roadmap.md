@@ -1,12 +1,16 @@
+Version 1.2
+
+* New Plugins
+  * Github plugin
+    * Will show information from a github repository in real time
+  * Transmission plugin
+    * Will show information from a transmission server
+
 Version 1.1
 
 * New Plugins
   * Uno plugin
     * Will play the card game UNO
-  * Github plugin
-    * Will show information from a github repository in real time
-  * Transmission plugin
-    * Will show information from a transmission server
   * Redbrick Committee Plugin
     * Will show committee information
   * Wiki plugin
