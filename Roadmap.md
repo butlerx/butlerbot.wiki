@@ -1,0 +1,21 @@
+Version 1.1
+
+* New Plugins
+  * Uno plugin
+    * Will play the card game UNO
+  * Github plugin
+    * Will show information from a github repository in real time
+  * Transmission plugin
+    * Will show information from a transmission server
+  * Redbrick Committee Plugin
+    * Will show committee information
+* New features/Bug fixes
+  * Control channel
+    * A channel where some bot features will be available
+  * Countdown
+    * [Challenges will be persistent across restarts of the bot](https://github.com/creadak/creabot/issues/42)
+    * [Ability to define round order and game length](https://github.com/creadak/creabot/issues/60)
+    * [Open challenges](https://github.com/creadak/creabot/issues/53)
+  * Cards Against Humanity
+    * [Add !stats command](https://github.com/creadak/creabot/issues/14)
+    * [Add ability to turn card packs on and off](https://github.com/creadak/creabot/issues/10)
