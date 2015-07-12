@@ -106,6 +106,6 @@ You can then guess the conundrum with the !buzz command.
 
 For instance, if the conundrum is C H I N A L U N G, you can correctly guess the conundrum with the following in the countdown channel:
 
-!buzz launching
+* !buzz launching
 
 ## Configuration
