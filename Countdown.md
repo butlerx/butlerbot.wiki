@@ -44,6 +44,14 @@ Where nick is the nickname of the player whose challenge you wish to accept. The
 
 If you accpet a challenge from a player who hasn't challenged you, this command will challenge that player.
 
+### Listing Challenges
+
+If you have been away from the channel a while and wish to see who has challenged you since you were last active use the following command:
+
+* !list
+
+This will show both challenges you have issues, and challenges that have been issued against you.
+
 ### Selecting letters
 
 When it is your turn to select letters for the round, you will be able to do so with a command similar to:
