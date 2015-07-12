@@ -1,4 +1,5 @@
 * [Home](https://github.com/creadak/creabot/wiki)
+  * [Roadmap](https://github.com/creadak/creabot/wiki/Roadmap)
   * Configuration
   * Plugins
     * Writing Plugins
