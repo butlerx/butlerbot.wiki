@@ -44,11 +44,51 @@ Where nick is the nickname of the player whose challenge you wish to accept. The
 
 If you accpet a challenge from a player who hasn't challenged you, this command will challenge that player.
 
-### Selecting letters and numbers
+### Selecting letters
+
+When it is your turn to select letters for the round, you will be able to do so with a command similar to:
+
+* !cd ccvccvccv
+
+Where c is a consonant, and v is a vowel. Each selection must have at least three vowels, so cccccvvvv would be a valid argument to this command while cccccccvv would not.
 
 ### Playing letters
 
+After the rounds letters are selected, you will be PM'd with the letters for the round. For instance the letters for the round are:
+
+* G Y H D N O U E R
+
+You can play a word (hound, for instance) with the following command:
+
+* !cd hound
+
+If you spot a longer word, (such as in this instance, greyhound), you can resubmit an answer.
+
+Letters may not be reused more than once, and words must be at least three letters long to be valid submissions.
+
+### Selecting numbers
+
+When it is your turn to select numbers for the round, you will be able to do so with a command similar to:
+
+* !cd llssss
+
+Where l is a large number and s is a small number. Each selection can have a maximum of 4 large numbers, so llllss is a valid argument for this command, however llllll is not.
+
 ### Playing numbers
+
+After the round numbers are selected you will be PM'd the numbers and the target for the round. For instance, the numbers for the round are 75 50 2 3 8 7 and the target for the round is 812.
+
+Maths expressions can use the following characters:
+
+`1 2 3 4 5 6 7 8 9 0 + - * / ( )`
+
+Spaces are also allowable. All other characters are invalid, meaning that 1 + 2 - 3 would be a valid expression, while 3^3 would not.
+
+Answers must also result in a whole number, and may not reuse numbers more times than they appear.
+
+In this case the target can be achieved with the following expression: 7 * 2 * (50 + 8) so to play this, use the following command in PM:
+
+* !cd 7 * 2 * (50 + 8)
 
 ### Locking your answer
 
@@ -59,5 +99,13 @@ In order to lock your answer you can use the following command either in the Cou
 This will lock your answer, and you will not be able to change it. If both players lock in their answer the round will end and the game will move on to the next round after scores are updated.
 
 ### Conundrum
+
+During the conundrum round, a 9 letter word will be jumbled and displayed.
+
+You can then guess the conundrum with the !buzz command.
+
+For instance, if the conundrum is C H I N A L U N G, you can correctly guess the conundrum with the following in the countdown channel:
+
+!buzz launching
 
 ## Configuration
