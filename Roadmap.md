@@ -9,6 +9,8 @@ Version 1.1
     * Will show information from a transmission server
   * Redbrick Committee Plugin
     * Will show committee information
+  * Wiki plugin
+    * Will direct you to the wiki depending on which channel you are in
 * New features/Bug fixes
   * Control channel
     * A channel where some bot features will be available
