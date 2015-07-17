@@ -1,3 +1,10 @@
+Version 1.3
+
+* New Plugins
+  * Fluxx
+* Other
+  * Major refactoring in plugins
+
 Version 1.2
 
 * New Plugins
