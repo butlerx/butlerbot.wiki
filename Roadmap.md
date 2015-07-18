@@ -1,17 +1,12 @@
-Version 1.3
-
-* New Plugins
-  * Fluxx
-* Other
-  * Major refactoring in plugins
-
 Version 1.2
 
 * New Plugins
   * Github plugin
     * Will show information from a github repository in real time
-  * Transmission plugin
-    * Will show information from a transmission server
+  * Fluxx
+    * Will play the card game Fluxx
+* Other
+  * Refactoring code in plugins
 
 Version 1.1
 
