@@ -10,7 +10,7 @@ Please note that this plugin is in beta, and not currently on the master branch
 ### Public Commands
 * **!cards** - Show the cards you have in your hand.
 * **!challenge** - Challenge a player if they haven't said uno before playing their second to last card, or other events
-* **!join ** - Join, or start, a new game. 
+* **!join** - Join, or start, a new game. 
 * **!j** - Alias for join command.
 * **!quit** - Quit from the game. (Not currently implemented)
 * **!score** - Show each players current score. (Not currently implemented)
@@ -20,8 +20,10 @@ Please note that this plugin is in beta, and not currently on the master branch
 
 
 ### Private Commands
-* **!udraw ** - Draw a card from the deck
-* **!uend ** - End your turn prematurely
-* **!uplay # ** - Play a card from your hand, where # represents the numbered index of the card you wish to play.
+* **!udraw** - Draw a card from the deck
+* **!uend** - End your turn prematurely
+* **!uplay #** - Play a card from your hand, where # represents the numbered index of the card you wish to play.
 
-All of these commands are case insensitive and are trimmed for whitespace so "!start" and "    !StaRt" will work the same
+All of these commands are case insensitive and are trimmed for whitespace so "!start" and "    !StaRt" will work the same.
+
+## Playing
