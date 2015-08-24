@@ -28,3 +28,5 @@ Version 1.1
     * [Add !stats command](https://github.com/creadak/creabot/issues/14)
     * [Add ability to turn card packs on and off](https://github.com/creadak/creabot/issues/10)
     * [Players who have just joined the game are wrongly shown as needing to play](https://github.com/creadak/creabot/issues/27)
+* Other
+  * Finish the wiki for all current plugins
