@@ -8,7 +8,7 @@ This plugin plays an IRC version of the popular British game show Countdown
 * **!accept [nick]#** Accept a challenge from a player.
 * **!buzz [word]** - Guess a word during the conundrum round.
 * **!cd [string]** - Lets you select consonants and vowels during a letters round, and large and small numbers in a numbers round
-* **!challenge [nick]** - Challenge someone to a game.
+* **!challenge [nick] [config aguments]** - Challenge someone to a game.
 * **!join** - Join to the currently running game.
 * **!j** - Alias for join command.
 * **!list** - Shows challenges sent to you and challenges you have sent.
@@ -33,6 +33,12 @@ To issue a challenge use the following command:
 Where nick is the nickname of the player you wish to challenge to a game. The challenged player will be told they have been challenged and can accept the challenge at their leisure.
 
 If you challenge a player who has already challenged you, this command will function as an accept.
+
+You can control the length of a round by specifying the round length in the challenge.
+
+!challenege nick letters:30 numbers:60 conundrum:30
+
+You can specify any or none of the rounds and lengths are passed in seconds
 
 ### Accepting a Challenge
 
