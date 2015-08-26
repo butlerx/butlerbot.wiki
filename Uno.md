@@ -2,8 +2,7 @@
 
 This plugin plays the popular card game UNO over IRC
 
-Please note that this plugin is in beta, and not currently on the master branch
-
+Please note that this plugin is in beta
 
 ## Commands
 
