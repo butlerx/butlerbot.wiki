@@ -25,7 +25,7 @@
 
 * New Plugins
   * Redbrick committee plugin
-    * Will show committee information for https://redbrick.dcu.ie
+    * Will show committee information for http://redbrick.dcu.ie
   * Github
     * Will show realtime information from a specified github repository in a specified channel.
 * New Features
