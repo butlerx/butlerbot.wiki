@@ -37,8 +37,7 @@
     * [Add ability to turn card packs on and off](https://github.com/creadak/creabot/issues/10)
 * Bugfixes
   * Cards Against Humanity
-    * [Players who have just joined the game are wrongly shown as needing to play](https://github.com/creadak/creabot/
-    issues/27)
+    * [Players who have just joined the game are wrongly shown as needing to play](https://github.com/creadak/creabot/issues/27)
     * [Remove is_active column from points table](https://github.com/creadak/creabot/issues/13)
     * [Game doesn't stop if all players !quit](https://github.com/creadak/creabot/issues/93)
 * Other
