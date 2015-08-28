@@ -28,6 +28,8 @@
     * Will show committee information for http://redbrick.dcu.ie
   * Github
     * Will show realtime information from a specified github repository in a specified channel.
+  * Book Club Plugin
+    * Will provide utilities for running a book club over IRC
 * New Features
   * Uno
     * [Declaration and challenge of players (!uno)](https://github.com/creadak/creabot/issues/97)
