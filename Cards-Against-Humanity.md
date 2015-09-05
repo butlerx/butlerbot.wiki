@@ -2,7 +2,6 @@
 
 This plugin plays the popular party game Cards Against Humanity over IRC
 
-
 ## Commands
 
 ### Public Commands
@@ -79,4 +78,100 @@ In both cases, you will lose 1 awesome point, and will be unable to discard agai
 
 ## Configuration
 
-## Database setup
+There are three files that comprise the configuration of the Cards Against Humanity, plugin\_code/cards\_against\_humanity/config/config.js, plugin\_code/cards\_against\_humanity/config/env/[production|development].json, and plugin\_code/cards\_against\_humantity/config/config.json
+
+### plugin\_code/cards\_against\_humanity/config/config.js
+
+This file shouldn't need to be edited, as it is responsible for loading the cards for the game from the card packs defined in this file and loading the production/development configurations. To disable a card pack, comment out the card packs you want to disable in the cardFiles dictionary and restart the bot.
+
+### plugin\_code/cards\_against\_humanity/config/env/[production|development].json
+
+#### Game Options
+
+##### setTopic
+
+This option should be set to true if you want the topic to be set or changed during games
+
+##### topicBase
+
+This string is used at the end of the topic that is to be set, so if the string supplied to this option is "|| Cards Against Humanity rules" and the topic to be set is "No game running!" then the topic will be set to "No game running! || Cards Against Humanity rules"
+
+##### notifyUsers
+
+Set this option to true if you want all users in the channel to be notified if a game is started in the channel. Not recommended for large channels as flood protection limits will greatly increase the time before startup.
+
+##### pointLimit
+
+This option sets the default points limit. The game will continue until one player reaches this point limit.
+
+##### idleLimit
+
+This option sets how many times a player can idle through a round before they are banned from rejoining. If this option is set to 2, then a player can idle twice, and rejoin, but if they idle a third time, they will not be allowed to rejoin the game.
+
+##### secondsBeforeStart
+
+This option sets the amount of seconds the game should wait before trying to start the first round.
+
+##### roundMinutes
+
+This option sets the amount of minutes a round should last. If all players select an answer the round will end instantly, but if a player idles, the round will last for this many minutes.
+
+##### database
+
+If this option is set to true, game details will be recorded in a database as specified in plugin\_code/cards\_against\_humanity/config/config.json
+
+#### Plugin Options
+
+##### channels
+
+This option contains a list of channels that the plugin should respond to commands it defines.
+
+##### channelsToExclude
+
+This is an array of strings that the command should ignore commands in. Only used if the channels option is set to 'all'
+
+##### channelsToJoin
+
+This is an array of channels that the bot should join. The cards against humanity plugin doesn't support playing the games in multiple channels, so this should only contain one entry.
+
+### plugin\_code/cards\_against\_humanity/config/config.json
+
+This file contains the configuration for the database if you wish to record details of each game for stats.
+
+## Database Setup
+
+If you have the option to store game details in a database you should follow these steps.
+
+### Initial setup
+
+The database should be setup and details added to plugin\_code/cards\_against\_humanity/config.json
+
+### Initialising the database
+
+Run the following command to initialise the database:
+
+For development:
+* NODE\_ENV=development node\_modules/.bin/sequelize db:migrate
+
+For production:
+* NODE\_ENV=production node\_modules/.bin/sequelize db:migrate
+
+### Fixing typos
+
+Occasionally cards may have typos and will need to be fixed in both the json file and the database. When upgrading from a previous version the following command will fix these typos.
+
+For development:
+* NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/typo_fixes.js
+
+For production:
+* NODE\_ENV=production plugin\_code/cards\_against\_humanity/db/typo_fixes.js
+
+### Importing the cards to the database
+
+After the database is initialized and running the typo fixes, run the following command to import the question and answer cards into the database.
+
+For development:
+* NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
+
+For production
+* NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
