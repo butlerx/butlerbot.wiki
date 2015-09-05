@@ -26,3 +26,15 @@ Stop information can be filtered by providing the bus routes you want informatio
 And you will be shown the next five buses due at the stop that match the routes you provided.
 
 ## Configuration
+
+### channels
+
+This option contains a list of channels that the plugin should respond to commands it defines.
+
+### channelsToExclude
+
+This is an array of strings that the command should ignore commands in. Only used if the channels option is set to 'all'
+
+### channelsToJoin
+
+This is an array of channels that the bot should join. The cards against humanity plugin doesn't support playing the games in multiple channels, so this should only contain one entry.
