@@ -123,3 +123,89 @@ For instance, if the conundrum is C H I N A L U N G, you can correctly guess the
 * !buzz launching
 
 ## Configuration
+
+### letterOptions
+
+#### vowels
+
+This is a dictionary of the vowels that should be included in the game and the amount of them that should be included in the pool.
+
+#### consonants
+
+This is a dictionary of the consonants that should be included in the game and the amount of them that should be included in the pool.
+
+### numberOptions
+
+#### large
+
+This is an array of the numbers that should be used for the large numbers pool.
+
+#### small
+
+This is an array of the numbers that should be used doe the small numbers pool.
+
+### roundOptions
+
+#### letters
+
+This is an array of numbers indicating which rounds should be run as letter games.
+
+#### numbers
+
+This is an array of numbers indicating which rounds should be run as number games.
+
+#### lettersRoundMinutes
+
+This option specifies how many minutes letter games should last.
+
+#### numbersRoundMinutes
+
+This option specifies how many minutes number games should last.
+
+#### conundrumRoundMinutes
+
+This option specifies how many minutes conundrums should last.
+
+#### secondsBeforeConundrum
+
+This option specifies how many seconds the game should wait before starting the conundrum round.
+
+#### minimumVowels
+
+This option specifies the minimum amount of vowels each letter round should have.
+
+#### minimumConsonants
+
+This option specifies the minimum amount of consonants each letter round should have.
+
+### gameOptions
+
+#### setTopic
+
+This option should be set to true if you want the topic to be set or changed during games.
+
+#### topicBase
+
+This string is appended to the end of the topic every time the topic is changed. If this option is set to "|| Countdown rules" and the topic is set to "No game running!" then the topic will be set to "No game running || Countdown rules".
+
+#### minutesBeforeStart
+
+This option specifies how many minutes to wait for the other player to join.
+
+#### maxIdleCount
+
+This option specifies how many times a player can idle through a round, before the game declares the other player the winner.
+
+### pluginOptions
+
+#### channels
+
+This option contains a list of channels that the plugin should respond to commands it defines.
+
+#### channelsToExclude
+
+This is an array of strings that the command should ignore commands in. Only used if the channels option is set to 'all'.
+
+#### channelsToJoin
+
+This is an array of channels that the bot should join. The countdown plugin doesn't support playing the games in multiple channels, so this should only contain one entry.
