@@ -45,13 +45,3 @@
 * Other
   * Control channel where certain admin features of the bot will be available
   * Finish updating the wiki for all current plugins
-
-#### Version 1.1
-
-* New Plugins
-  * Will play the card game UNO
-* New Features
-  * Countdown
-    * [Round length configurable in challenges](https://github.com/creadak/creabot/issues/77)
-* Bugfixes
-  * None
