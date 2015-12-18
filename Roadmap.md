@@ -14,7 +14,7 @@
 * New Features
   * Countdown
     * [Open challenges](https://github.com/creadak/creabot/issues/53)
-    * [Challenges persist after restarts of the bot](Challenges will be persistent across restarts of the bot)
+    * [Challenges persist after restarts of the bot](https://github.com/creadak/creabot/issues/42)
 * Bugfixes
   * Countdown
     * [Countdown can sometimes print the same thing twice](https://github.com/creadak/creabot/issues/90)
