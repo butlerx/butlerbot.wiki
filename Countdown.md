@@ -27,25 +27,25 @@ All of these commands are case insensitive and are trimmed for whitespace so "!j
 ### Challenging a Player
 
 To issue a challenge use the following command:
-
+```
 !challenge nick
-
+```
 Where nick is the nickname of the player you wish to challenge to a game. The challenged player will be told they have been challenged and can accept the challenge at their leisure.
 
 If you challenge a player who has already challenged you, this command will function as an accept.
 
 You can control the length of a round by specifying the round length in the challenge.
-
+```
 !challenege nick letters:30 numbers:60 conundrum:30
-
+```
 You can specify any or none of the rounds and lengths are passed in seconds
 
 ### Accepting a Challenge
 
 To accept a challenge simply use the following command:
-
+```
 !accept nick
-
+```
 Where nick is the nickname of the player whose challenge you wish to accept. The challenger will be asked to join the game and only after the challenger joins will the challenge be removed. This means that if you accept, but the challenger isn't around or can't play, the challenge remains valid.
 
 If you accpet a challenge from a player who hasn't challenged you, this command will challenge that player.
@@ -53,29 +53,29 @@ If you accpet a challenge from a player who hasn't challenged you, this command 
 ### Listing Challenges
 
 If you have been away from the channel a while and wish to see who has challenged you since you were last active use the following command:
-
-* !list
-
+```
+!list
+```
 This will show both challenges you have issues, and challenges that have been issued against you.
 
 ### Selecting letters
 
 When it is your turn to select letters for the round, you will be able to do so with a command similar to:
-
-* !cd ccvccvccv
-
+```
+!cd ccvccvccv
+```
 Where c is a consonant, and v is a vowel. Each selection must have at least three vowels, so cccccvvvv would be a valid argument to this command while cccccccvv would not.
 
 ### Playing letters
 
 After the rounds letters are selected, you will be PM'd with the letters for the round. For instance the letters for the round are:
 
-* G Y H D N O U E R
+`G Y H D N O U E R`
 
 You can play a word (hound, for instance) with the following command:
-
-* !cd hound
-
+```
+!cd hound
+```
 If you spot a longer word, (such as in this instance, greyhound), you can resubmit an answer.
 
 Letters may not be reused more than once, and words must be at least three letters long to be valid submissions.
@@ -83,9 +83,9 @@ Letters may not be reused more than once, and words must be at least three lette
 ### Selecting numbers
 
 When it is your turn to select numbers for the round, you will be able to do so with a command similar to:
-
-* !cd llssss
-
+```
+!cd llssss
+```
 Where l is a large number and s is a small number. Each selection can have a maximum of 4 large numbers, so llllss is a valid argument for this command, however llllll is not.
 
 ### Playing numbers
@@ -101,15 +101,15 @@ Spaces are also allowable. All other characters are invalid, meaning that 1 + 2 
 Answers must also result in a whole number, and may not reuse numbers more times than they appear.
 
 In this case the target can be achieved with the following expression: 7 * 2 * (50 + 8) so to play this, use the following command in PM:
-
-* !cd 7 * 2 * (50 + 8)
-
+```
+!cd 7 * 2 * (50 + 8)
+```
 ### Locking your answer
 
 In order to lock your answer you can use the following command either in the Countdown channel or in PM:
-
-* !lock
-
+```
+!lock
+```
 This will lock your answer, and you will not be able to change it. If both players lock in their answer the round will end and the game will move on to the next round after scores are updated.
 
 ### Conundrum
@@ -118,10 +118,10 @@ During the conundrum round, a 9 letter word will be jumbled and displayed.
 
 You can then guess the conundrum with the !buzz command.
 
-For instance, if the conundrum is C H I N A L U N G, you can correctly guess the conundrum with the following in the countdown channel:
-
-* !buzz launching
-
+For instance, if the conundrum is `C H I N A L U N G`, you can correctly guess the conundrum with the following in the countdown channel:
+```
+!buzz launching
+```
 ## Configuration
 
 ### letterOptions

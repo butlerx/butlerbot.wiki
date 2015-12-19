@@ -31,29 +31,29 @@ All of these commands are case insensitive and are trimmed for whitespace so "!s
 ### Staring a new game
 
 To start a new game you can use any of the following commands
-
-* !start
-* !join
-* !j
-
+```
+!start
+!join
+!j
+```
 An optional number can be passed with these commands that will set the point limit for the game.
 
 ### Playing Cards
 
 When a round begins if you are not the Card Czar, you will be sent your cards in a PM. Each card will be prefixed with the index in your hand. To play a card, you can either use the following command in the channel, or in PM:
-
-* !cah 2
-
+```
+!cah 2
+```
 Where 2 is the index of the card you want to play. If you are required to play 2 or more white cards you can do so by simply providing the extra indexes. For instance:
-
-* !cah 0 1 2
-
+```
+!cah 0 1 2
+```
 ### Selecting A Winner
 
 After all players have selected their cards for the round, it will be the Card Czar's duty to select the winner or the round. Each answer will be shown in the channel, and will have an index prefixed to the full text of each players answer. To select a winner, simply use the following command in the channel:
-
-* !cah 4
-
+```
+!cah 4
+```
 Where 4 is the index of the most amusing/funny/disturbing/politically incorrect answer.
 
 ### Discarding Cards
@@ -65,21 +65,25 @@ In order to discard during a round, you must meet the following criteria:
 * You must not be the Card Czar for that round
 
 You have a choice when discarding, you can either discard your entire hand and get an entirely new hand, or discard specific cards. To discard your entire hand you can simply:
-
-* !discard
-
+```
+!discard
+```
 To discard specific cards, you can supply specific card indexes to the !discard command like so:
-
-* !discard 0 1 2 5 6 7 9
-
+```
+!discard 0 1 2 5 6 7 9
+```
 And only those cards will be removed from your hand and replaced.
 
 In both cases, you will lose 1 awesome point, and will be unable to discard again that round.
 
 ## Configuration
 
-There are three files that comprise the configuration of the Cards Against Humanity, plugin\_code/cards\_against\_humanity/config/config.js, plugin\_code/cards\_against\_humanity/config/env/[production|development].json, and plugin\_code/cards\_against\_humantity/config/config.json
-
+There are three files that comprise the configuration of the Cards Against Humanity,
+```
+plugin_code/cards_against_humanity/config/config.js
+plugin_code/cards_against_humanity/config/env/[production|development].json
+plugin_code/cards_against_humantity/config/config.json
+```
 ### plugin\_code/cards\_against\_humanity/config/config.js
 
 This file shouldn't need to be edited, as it is responsible for loading the cards for the game from the card packs defined in this file and loading the production/development configurations. To disable a card pack, comment out the card packs you want to disable in the cardFiles dictionary and restart the bot.
@@ -151,27 +155,34 @@ The database should be setup and details added to plugin\_code/cards\_against\_h
 Run the following command to initialise the database:
 
 For development:
-* NODE\_ENV=development node\_modules/.bin/sequelize db:migrate
-
+```
+NODE\_ENV=development node\_modules/.bin/sequelize db:migrate
+```
 For production:
-* NODE\_ENV=production node\_modules/.bin/sequelize db:migrate
-
+```
+NODE\_ENV=production node\_modules/.bin/sequelize db:migrate
+```
 ### Fixing typos
 
 Occasionally cards may have typos and will need to be fixed in both the json file and the database. When upgrading from a previous version the following command will fix these typos.
 
 For development:
-* NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/typo_fixes.js
-
+```
+NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/typo_fixes.js
+```
 For production:
-* NODE\_ENV=production plugin\_code/cards\_against\_humanity/db/typo_fixes.js
-
+```
+NODE\_ENV=production plugin\_code/cards\_against\_humanity/db/typo_fixes.js
+```
 ### Importing the cards to the database
 
 After the database is initialized and running the typo fixes, run the following command to import the question and answer cards into the database.
 
 For development:
-* NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
-
+```
+NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
+```
 For production
-* NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
+```
+NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
+```

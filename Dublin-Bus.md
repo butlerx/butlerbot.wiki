@@ -12,17 +12,17 @@ This plugin allows users to look up real time info for Dublin Bus stops
 ### Stop
 
 To show information for a particular stop, for example, stop number 497, use the following command:
-
-* !dbus 497
-
+```
+!dbus 497
+```
 This will show the next five buses for this stop.
 
 ### Filter routes
 
 Stop information can be filtered by providing the bus routes you want information for after the stop number. For instance, to show information for the 14 and 27b bus routes at stop 497, you can use the following command:
-
-* !dbus 497 14 27b
-
+```
+!dbus 497 14 27b
+```
 And you will be shown the next five buses due at the stop that match the routes you provided.
 
 ## Configuration
