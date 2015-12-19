@@ -20,6 +20,7 @@ Please note that this plugin is in beta
 * **!udraw** - Draw a card from the deck
 * **!uend** - End your turn prematurely
 * **!uplay # [color]** - Play a card from your hand, where # represents the numbered index of the card you wish to play. Supply one of [red,blue,green,yellow] to specify a colour when playing a Wild/Wild Draw Four card.
+* **!uno** - Declare you have one card left before playing your second last card.
 
 All of these commands are case insensitive and are trimmed for whitespace so "!start" and "    !StaRt" will work the same.
 
