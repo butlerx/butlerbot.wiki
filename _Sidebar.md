@@ -21,3 +21,7 @@
     * [Commands](https://github.com/creadak/creabot/wiki/Dublin-Bus#commands)
     * [Usage](https://github.com/creadak/creabot/wiki/Dublin-Bus#Usage)
     * [Configuration](https://github.com/creadak/creabot/wiki/Dublin-Bus#configuration)
+  * [Redbrick Commitee] (http://github.com/creadak/creabot/wiki/Commitee)
+    * [Commands](https://github.com/creadak/creabot/wiki/Commitee#commands)
+    * [Usage](https://github.com/creadak/creabot/wiki/Commitee#Usage)
+    * [Configuration](https://github.com/creadak/creabot/wiki/Commitee#configuration)
