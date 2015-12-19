@@ -122,7 +122,7 @@ This option sets the amount of minutes a round should last. If all players selec
 
 ##### database
 
-If this option is set to true, game details will be recorded in a database as specified in plugin\_code/cards\_against\_humanity/config/config.json
+If this option is set to true, game details will be recorded in a database as specified in `plugin_code/cards_against_humanity/config/config.json`
 
 #### Plugin Options
 
@@ -148,7 +148,7 @@ If you have the option to store game details in a database you should follow the
 
 ### Initial setup
 
-The database should be setup and details added to plugin\_code/cards\_against\_humanity/config.json
+The database should be setup and details added to `plugin_code/cards_against_humanity/config.json`
 
 ### Initialising the database
 
@@ -156,11 +156,11 @@ Run the following command to initialise the database:
 
 For development:
 ```
-NODE\_ENV=development node\_modules/.bin/sequelize db:migrate
+NODE_ENV=development node_modules/.bin/sequelize db:migrate
 ```
 For production:
 ```
-NODE\_ENV=production node\_modules/.bin/sequelize db:migrate
+NODE_ENV=production node_modules/.bin/sequelize db:migrate
 ```
 ### Fixing typos
 
@@ -168,11 +168,11 @@ Occasionally cards may have typos and will need to be fixed in both the json fil
 
 For development:
 ```
-NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/typo_fixes.js
+NODE_ENV=development plugin_code/cards_against_humanity/db/typo_fixes.js
 ```
 For production:
 ```
-NODE\_ENV=production plugin\_code/cards\_against\_humanity/db/typo_fixes.js
+NODE_ENV=production plugin_code/cards_against_humanity/db/typo_fixes.js
 ```
 ### Importing the cards to the database
 
@@ -180,9 +180,9 @@ After the database is initialized and running the typo fixes, run the following 
 
 For development:
 ```
-NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
+NODE_ENV=development plugin_code/cards_against_humanity/db/db_setup.js
 ```
 For production
 ```
-NODE\_ENV=development plugin\_code/cards\_against\_humanity/db/db_setup.js
+NODE_ENV=development plugin_code/cards_against_humanity/db/db_setup.js
 ```
