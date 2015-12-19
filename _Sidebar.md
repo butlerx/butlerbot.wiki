@@ -16,7 +16,7 @@
   * [Uno](https://github.com/creadak/creabot/wiki/Uno)
     * [Commands](https://github.com/creadak/creabot/wiki/Uno#commands)
     * [Playing](https://github.com/creadak/creabot/wiki/Uno#playing)
-    * [Configuration](https://github.com/creadak/creabot/wiki/Uno#coonfiguration)
+    * [Configuration](https://github.com/creadak/creabot/wiki/Uno#configuration)
   * [Dublin Bus](https://github.com/creadak/creabot/wiki/Dublin-Bus)
     * [Commands](https://github.com/creadak/creabot/wiki/Dublin-Bus#commands)
     * [Usage](https://github.com/creadak/creabot/wiki/Dublin-Bus#Usage)
