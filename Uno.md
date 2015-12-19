@@ -109,6 +109,12 @@ This setting controls how many times a player can idle in a game before they are
 #### idleRoundTimerDecrement
 This is the amount of seconds that a characters turn decreases for each turn they have idled for. Two times this number must be less then turnMinutes.
 
+#### topicBase
+This is the base for the topic for the channel to be based off.
+
+#### setTopic
+Tells the bot if it should set the topic for the channel or not.
+
 
 ### pluginOptions
 `plugin_code/uno/config/config.json`
