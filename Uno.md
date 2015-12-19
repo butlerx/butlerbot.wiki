@@ -8,14 +8,13 @@ Please note that this plugin is in beta
 
 ### Public Commands
 * **!cards** - Show the cards you have in your hand.
-* **!challenge** - Challenge a player if they haven't said uno before playing their second to last card, or other events (Not currently implemented)
-* **!join** - Join, or start, a new game. 
+* **!challenge** - Challenge a player if they haven't said uno before playing their second to last card and have them draw two cards.
 * **!j** - Alias for join command.
-* **!quit** - Quit from the game. 
+* **!quit** - Quit from the game.
 * **!score** - Show each players current score. (Not currently implemented)
-* **!start** - Start the game if there are 
+* **!start** - Start the game if there are
 * **!stop** - Stop the currently running game.
-* **!uno** - Declare you have one card left before playing your second last card (Not currently implemented)
+* **!uno** - Declare you have one card left before playing your second last card.
 
 ### Private Commands
 * **!udraw** - Draw a card from the deck
