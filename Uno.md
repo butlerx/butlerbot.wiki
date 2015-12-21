@@ -18,7 +18,7 @@ Please note that this plugin is in beta
 - **!udraw** - Draw a card from the deck
 - **!uend** - End your turn prematurely
 - **!uplay # [color]** - Play a card from your hand, where # represents the numbered index of the card you wish to play. Supply one of [red,blue,green,yellow] to specify a colour when playing a Wild/Wild Draw Four card.
-- **!uno** - Declare you have one card left before playing your second last card.
+- **!uno # [color]** - Declare you have one card left before playing your second last card. If given card index it will play that card from your hand.
 
 All of these commands are case insensitive and are trimmed for whitespace so "!start" and "    !StaRt" will work the same.
 
@@ -71,18 +71,58 @@ The card you drew doesn't have to be played and if you don't wish to use it you 
 in PM to end your go. If the card you drew was not able to be played your go would automatically end.
 
 ### UNO
-
 Once you are about to play your second last card you must declare uno this can be done my using the following command in the channel or in PM:
+
 ```
 !uno
 ```
+
+The player can also use this command to play there second to last card such as shown below
+
+```
+!uno 1
+```
+
+where 1 is the index position of the card the players
+
 If the player doesn't do this they are open to being challenged by any other player using the following command in the channel:
+
 ```
 !challenge
 ```
+
 If the player didn't declare uno they will be made to draw 2 card but if they did the player who challenged will be made draw 2 cards.
 
 ### Winning
 The first player to have no cards in their hand will be declared the winner of the game.
 
 ## Configuration
+### gameOptions
+`plugin_code/uno/config/config.json`
+
+#### turnMinutes
+This option controls how long each player has to play during a round of the game.
+
+#### maxIdleTurns
+This setting controls how many times a player can idle in a game before they are removed from the game.
+
+#### idleRoundTimerDecrement
+This is the amount of seconds that a characters turn decreases for each turn they have idled for. Two times this number must be less then turnMinutes.
+
+#### topicBase
+This is the base for the topic for the channel to be based off.
+
+#### setTopic
+Tells the bot if it should set the topic for the channel or not.
+
+### pluginOptions
+`plugin_code/uno/config/config.json`
+
+#### channels
+This option contains a list of channels that the plugin should respond to commands it defines.
+
+#### channelsToExclude
+This is an array of strings that the command should ignore commands in. Only used if the channels option is set to 'all'.
+
+#### channelsToJoin
+This is an array of channels that the bot should join. The countdown plugin doesn't support playing the games in multiple channels, so this should only contain one entry.
