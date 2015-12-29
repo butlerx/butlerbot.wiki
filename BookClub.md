@@ -37,20 +37,20 @@ will add it without a page number
 <butlerx> !suggest Do Androids Dream of Electric Sheep?
 <butlerbot> Book added!
 ```
-will add it as author unknown 
+will add it as author unknown
 
 ## Configuration
-# channels
+### channels
 This option contains a list of channels that the plugin should respond to commands it defines.
 
-# channelsToExclude
+### channelsToExclude
 This is an array of strings that the command should ignore commands in. Only used if the channels option is set to 'all'
 
-# channelsToJoin
+### channelsToJoin
 This is an array of channels that the bot should join. The cards against humanity plugin doesn't support playing the games in multiple channels, so this should only contain one entry.
 
-#### topicBase
+### topicBase
 This is the base for the topic for the channel to be based off.
 
-#### setTopic
+### setTopic
 Tells the bot if it should set the topic for the channel or not.

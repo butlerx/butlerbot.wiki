@@ -19,11 +19,11 @@ To add a link:
 ```
 
 ## Configuration
-# channels
+### channels
 This option contains a list of channels that the plugin should respond to commands it defines.
 
-# channelsToExclude
+### channelsToExclude
 This is an array of strings that the command should ignore commands in. Only used if the channels option is set to 'all'
 
-# channelsToJoin
+### channelsToJoin
 This is an array of channels that the bot should join. The cards against humanity plugin doesn't support playing the games in multiple channels, so this should only contain one entry.
