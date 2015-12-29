@@ -1,4 +1,3 @@
-# Dublin Bus
 This plugin allows users to look up real time info for Dublin Bus stops
 
 ## Commands

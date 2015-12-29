@@ -1,4 +1,3 @@
-# Redbrick Committee
 This plugin allows users to look up who is in on the redbrick committee and who is currently in what position
 
 ## Commands

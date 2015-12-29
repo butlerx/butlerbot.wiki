@@ -1,4 +1,3 @@
-# Countdown
 This plugin plays an IRC version of the popular British game show Countdown
 
 ## Commands

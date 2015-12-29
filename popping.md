@@ -1,8 +1,8 @@
-# popping
-This plugin allows users to get links to popping related content
+This plugin allows
+ users to get links to popping related content
 
 ## Commands
-- **!pop ** - gives a random link to something popping related
+- **!pop** - gives a random link to something popping related
 - **!pop [link]** - adds link to list of links
 
 ## Usage

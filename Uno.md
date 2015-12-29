@@ -1,4 +1,3 @@
-# UNO
 This plugin plays the popular card game UNO over IRC
 
 Please note that this plugin is in beta

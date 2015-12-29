@@ -1,4 +1,3 @@
-# Cards Against Humanity
 This plugin plays the popular party game Cards Against Humanity over IRC
 
 ## Commands
