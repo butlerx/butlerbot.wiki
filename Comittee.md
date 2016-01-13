@@ -1,6 +1,6 @@
 This plugin allows users to look up who is in on the redbrick committee and who is currently in what position
 
-## Commands
+# Commands
 All command can be used in pm or channel
 - **!cmt** - lists full Committee
 - **!chair** - PM you the chairs name and their username
@@ -13,7 +13,7 @@ All command can be used in pm or channel
 - **!webmaster** - PM you the webmaster name and their username
 - **!fyr** - PM you the first year rep name and their username
 
-## Usage
+# Usage
 If you want to PM you off a list of the full Committee you can simply use the command:
 
 ```
@@ -30,8 +30,8 @@ If you wanted to just PM you the helpdesk.
 
 Each command can be rate limited to once a minute so the user will have to wait a minute between PMing you the position. This is off by default
 
-## Configuration
-### Committee
+# Configuration
+## Committee
 Inside `plugin_code/redbrick_committee/config/committee.json` are all the current committee members in the format:
 
 ```
@@ -40,17 +40,17 @@ Inside `plugin_code/redbrick_committee/config/committee.json` are all the curren
 
 Where Cian is the persons name, butlerx the username and role their current position on committee. These can be easily updated but only recognised positions will be PM to you
 
-### waitTime
+## waitTime
 Inside `plugin_code/redbrick_committee/config/config.json` is the variable waitTime, this number, by default 1, is the amount of minutes the wait timer will be set for.
 
-### waitOn
+## waitOn
 Inside `plugin_code/redbrick_committee/config/config.json` is the variable waitOn, this controls weather the wait time is on or not.
 
-### channels
+## channels
 This option contains a list of channels that the plugin should respond to commands it defines.
 
-### channelsToExclude
+## channelsToExclude
 This is an array of strings that the command should ignore commands in. Only used if the channels option is set to 'all'
 
-### channelsToJoin
-This is an array of channels that the bot should join. The cards against humanity plugin doesn't support playing the games in multiple channels, so this should only contain one entry.
+## channelsToJoin
+This is an array of channels that the bot should join. 

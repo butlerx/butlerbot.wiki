@@ -12,6 +12,7 @@ Currently the bot can do the following:
 - Give information about the committee members of redbrick
 - Post links to popping related content
 - Manage BookClub and choose next Book
+- Gives links to redbrick wiki with helpful information 
 
 The bot is extensible through the use of plugins. This is achieved using the plug library.
 
